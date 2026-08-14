@@ -1,0 +1,263 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #111827;
+    color: white;
+    height: 100vh;
+}
+
+.container {
+    max-width: 900px;
+    height: 100vh;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+}
+
+header {
+    background: #1f2937;
+    padding: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #374151;
+}
+
+header h1 {
+    font-size: 22px;
+}
+
+.header-buttons {
+    display: flex;
+    gap: 10px;
+}
+
+.header-buttons button {
+    border: none;
+    background: #374151;
+    color: white;
+    padding: 8px 12px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.chat-box {
+    flex: 1;
+    overflow-y: auto;
+    padding: 15px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.message {
+    padding: 12px;
+    border-radius: 12px;
+    max-width: 85%;
+    word-wrap: break-word;
+}
+
+.user {
+    background: #2563eb;
+    align-self: flex-end;
+}
+
+.bot {
+    background: #374151;
+    align-self: flex-start;
+}
+
+.input-area {
+    display: flex;
+    gap: 10px;
+    padding: 15px;
+    background: #1f2937;
+    border-top: 1px solid #374151;
+}
+
+#userInput {
+    flex: 1;
+    resize: none;
+    border: none;
+    outline: none;
+    padding: 12px;
+    border-radius: 10px;
+    background: #374151;
+    color: white;
+}
+
+#sendBtn {
+    border: none;
+    background: #2563eb;
+    color: white;
+    padding: 12px 18px;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+#sendBtn:hover {
+    opacity: 0.9;
+}
+
+/* Dark / Light Mode */
+
+.light-mode {
+    background: #f3f4f6;
+    color: #111;
+}
+
+.light-mode header {
+    background: white;
+}
+
+.light-mode .input-area {
+    background: white;
+}
+
+.light-mode #userInput {
+    background: #e5e7eb;
+    color: black;
+}
+
+.light-mode .bot {
+    background: #d1d5db;
+    color: black;
+}/* =================================
+   STEP 4 - LIGHT / DARK MODE
+   ================================= */
+
+/* Smooth color change */
+body,
+header,
+main,
+footer,
+.message,
+textarea,
+input,
+button {
+    transition: background-color 0.3s ease,
+                color 0.3s ease,
+                border-color 0.3s ease;
+}
+
+
+/* =================================
+   LIGHT MODE
+   ================================= */
+
+body {
+    background: #f5f7fb;
+    color: #1f2937;
+}
+
+
+/* =================================
+   DARK MODE
+   ================================= */
+
+body.dark-mode {
+    background: #0f172a;
+    color: #f8fafc;
+}
+
+
+/* Header */
+body.dark-mode header {
+    background: #1e293b;
+    color: #ffffff;
+}
+
+
+/* Main area */
+body.dark-mode main {
+    background: #0f172a;
+    color: #ffffff;
+}
+
+
+/* Chat messages */
+body.dark-mode .message {
+    color: #ffffff;
+}
+
+
+/* User message */
+body.dark-mode .user-message {
+    background: #2563eb;
+    color: #ffffff;
+}
+
+
+/* AI message */
+body.dark-mode .bot-message {
+    background: transparent;
+    color: #ffffff;
+}
+
+
+/* Input box */
+body.dark-mode textarea,
+body.dark-mode input {
+    background: #334155;
+    color: #ffffff;
+    border-color: #475569;
+}
+
+
+/* Placeholder */
+body.dark-mode textarea::placeholder,
+body.dark-mode input::placeholder {
+    color: #cbd5e1;
+}
+
+
+/* Send button */
+body.dark-mode button {
+    color: #ffffff;
+}
+
+
+/* Footer */
+body.dark-mode footer {
+    background: #1e293b;
+    border-color: #334155;
+}
+
+
+/* =================================
+   LIGHT MODE OVERRIDES
+   ================================= */
+
+body:not(.dark-mode) header {
+    background: #ffffff;
+    color: #111827;
+}
+
+body:not(.dark-mode) main {
+    background: #f5f7fb;
+    color: #111827;
+}
+
+body:not(.dark-mode) .bot-message {
+    color: #111827;
+}
+
+body:not(.dark-mode) .user-message {
+    color: #ffffff;
+}
+
+
+/* =================================
+   DARK MODE BUTTON
+   ================================= */
+
+body.dark-mode #darkMode,
+body.dark-mode #darkModeBtn,
+body.dark-mode .dark-mode {
+    background: #334155;
+}
