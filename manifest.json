@@ -1,0 +1,10 @@
+{
+  "name": "AI Chat Pro",
+  "short_name": "AI Chat Pro",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#000000",
+  "description": "AI Chat Pro voice chat application",
+  "icons": []
+}
